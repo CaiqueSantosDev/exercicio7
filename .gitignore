@@ -1,0 +1,10 @@
+# Ignorar ambiente virtual
+.venvproj7/
+.venv/
+venv/
+
+# Arquivos Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
